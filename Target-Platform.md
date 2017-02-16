@@ -1,0 +1,2 @@
+Our target platform is a 16:9 laptop screen with a horizontal orientation. The button sizes will be designed with mouse clicks in mind, as will all menus and other interactive elements.
+This platform was chosen because it's likely our target user would be playing the battleship game on a laptop.
